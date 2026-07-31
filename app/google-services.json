@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1071429071859",
+    "project_id": "familyconnect-00",
+    "storage_bucket": "familyconnect-00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1071429071859:android:c589f17181f3377ee25886",
+        "android_client_info": {
+          "package_name": "com.usd.familyconnect"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1071429071859-76thoei0gasle9pl81oko6nn6mtl7mrh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.usd.familyconnect",
+            "certificate_hash": "e819b59d4399287e2e44b9a651a6527c61bbc3f9"
+          }
+        },
+        {
+          "client_id": "1071429071859-c96s7cgt2ivlm3pvkgka7tsqc30k3tuo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHAMzSXcVOXqFlKW2Hnv7ZoGfk7N2potA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1071429071859-c96s7cgt2ivlm3pvkgka7tsqc30k3tuo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
